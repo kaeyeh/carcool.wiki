@@ -9,3 +9,8 @@ curl 'https://api.etherscan.io/api?module=account&action=tokenbalance&contractad
 
 result,
 {"status":"1","message":"OK","result":"135499"}
+
+
+# implementation 2, 
+using web3 access with rest api
+[ref](https://github.com/ar-to/ethereum-api)
