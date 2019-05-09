@@ -1,5 +1,11 @@
 ```
 order api example (for option 2, selected)
+-----------------------------------------------
+(base) a@xps:~$ curl -H 'Content-Type: application/json' -X PUT -d '{"sender":"a", "receiver":"b", "balance":123 }' http://167.99.226.115:5000/order
+{"sender":"a","balance":123}
+(base) a@xps:~$ curl http://167.99.226.115:5000/getBalance/b
+{"address":"b","balance":123}
+------------------------------------------------
 1. get balance with given address (for example 0x931D387731bBbC988B312206c74F77D004D6B84b)
 GET /getBalance/0x931D387731bBbC988B312206c74F77D004D6B84b 
 response:
