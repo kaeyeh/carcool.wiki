@@ -5,7 +5,7 @@ Welcome to the carcool wiki!
 # implementation 1, ether scan api instead of our own
 https://etherscan.io/apis#tokens
 example,  
-curl 'https://api.etherscan.io/api?module=account&action=tokenbalance&contractaddress=0x57d90b64a1a57749b0f932f1a3395792e12e7055&address=0xe04f27eb70e025b78871a2ad7eabe85e61212761&tag=latest'
+curl 'https://ropsten.etherscan.io/api?module=account&action=tokenbalance&contractaddress=0xccc0e3b869d2105a1960bba94f144910041fe2f4&address=0x1E4B96345Eb7C6392e3923E29095083f5ED863B7&tag=latest'
 
 result,
 {"status":"1","message":"OK","result":"135499"}
